@@ -114,5 +114,5 @@
   /* video buttons: open the story in the site player if there is one, else nothing (prototype) */
   root.addEventListener('click', ev => { const v = ev.target.closest('.tsx-video'); if (v) { const real = document.querySelector('.cases-video[data-video]:not([data-video=""])'); if (real) real.click(); } });
 
-  root.closest('section').dataset.testimonials-rail = 'a';
+  root.closest('section').dataset.tsx = 'a';
 })();
