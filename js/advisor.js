@@ -430,7 +430,7 @@
 
 /* Closing CTA visual (option A · Ribbons): the hero ribbon figure inside the CTA panel */
 (() => {
-  const pe = document.querySelector('.page-end'), cta = pe && pe.querySelector('.cta'), holder = cta && cta.querySelector('.cta-dotmatrix');
+  const pe = document.querySelector('.page-end'), cta = pe && pe.querySelector('.cta'), holder = cta && cta.querySelector('.dotmatrix-wrap');
   if (!holder) return;
   pe.dataset.cv = 'a';
   const ribbons = document.createElement('canvas'); ribbons.className = 'cta-rib'; ribbons.setAttribute('aria-hidden', 'true');
@@ -447,7 +447,7 @@
 (() => {
   document.querySelectorAll('.footer').forEach(ft => {
     if (ft.querySelector('.footer-actions')) return;
-    const head = [...ft.querySelectorAll('.footer-column h4')].find(h => /Contact/.test(h.textContent) && /Socials/.test(h.textContent)); if (!head) return;
+    const head = [...ft.querySelectorAll('.footer-column .footer-heading')].find(h => /Contact/.test(h.textContent) && /Socials/.test(h.textContent)); if (!head) return;
     const moved = [...ft.querySelectorAll('.footer-column .footer-link')].filter(a => /^(Contact|Book a Consultation)$/.test(a.textContent.trim()) && !a.closest('.footer-column').contains(head));
     if (!moved.length) return;
     const box = document.createElement('div'); box.className = 'footer-list footer-actions';
